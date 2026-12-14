@@ -1,0 +1,4 @@
+*.mat
+*.osm
+*.log
+__pycache__/
