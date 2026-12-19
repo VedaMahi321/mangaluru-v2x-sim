@@ -1,5 +1,7 @@
 # mangaluru-v2x-sim
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416838.svg)](https://doi.org/10.5281/zenodo.25416838)
+
 City-scale MATLAB simulation asking one question: **for a two-wheeler, how many traffic conflicts does a forward radar warn about, and how many more does V2X add?**
 
 **Simulation only.** Several sensor, link and GNSS parameters are assumed (listed below). Read the results as trends, not field performance.
