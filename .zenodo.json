@@ -1,0 +1,21 @@
+{
+  "title": "mangaluru-v2x-sim: MATLAB city-scale simulation: forward radar vs radar + V2X (C-V2X sidelink, MAC) conflict warning for two-wheelers, Mangaluru OSM map",
+  "description": "MATLAB city-scale simulation: forward radar vs radar + V2X (C-V2X sidelink, MAC) conflict warning for two-wheelers, Mangaluru OSM map",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Mohanarangan, Veda Prakash",
+      "affiliation": "National Institute of Technology Karnataka, Surathkal",
+      "orcid": "0000-0003-1313-5097"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "V2X",
+    "C-V2X",
+    "sidelink",
+    "simulation",
+    "two-wheeler safety"
+  ],
+  "access_right": "open"
+}
